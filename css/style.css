@@ -45,6 +45,55 @@
     color: #aab7ca;
 }
 
+.feature-section {
+    background: #f8faff;
+}
+
+.feature-eyebrow {
+    color: #0d6efd;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.feature-card {
+    border: 1px solid #e8edf5;
+    border-radius: 1.25rem;
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 1rem 2.5rem rgba(33, 72, 130, 0.1);
+}
+
+.feature-card-number {
+    display: inline-grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border-radius: 1rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.feature-card-number-blue {
+    color: #0d6efd;
+    background: #eaf2ff;
+}
+
+.feature-card-number-green {
+    color: #198754;
+    background: #e8f6ef;
+}
+
+.feature-card-number-purple {
+    color: #7251b5;
+    background: #f0ebfb;
+}
+
 .showcase-carousel {
     overflow: hidden;
     border-radius: 1.5rem;
